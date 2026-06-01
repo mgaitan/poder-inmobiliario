@@ -2,11 +2,12 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 
 const base = import.meta.env.BASE_URL;
+const assetBase = base.endsWith('/') ? base : `${base}/`;
 ---
 
 <BaseLayout title="Metodología | Atlas de poder inmobiliario urbano">
   <main class="method-page">
-    <a class="back-link" href={base}>Volver al atlas</a>
+    <a class="back-link" href={assetBase}>Volver al atlas</a>
     <section class="method-hero">
       <p class="kicker">Metodología</p>
       <h1>Un dataset auditable para mirar poder urbano.</h1>
@@ -42,9 +43,9 @@ const base = import.meta.env.BASE_URL;
       <article>
         <h2>Descargas</h2>
         <p>
-          <a href={`${base}data/projects.geojson`}>GeoJSON principal</a>,
-          <a href={`${base}data/summary.json`}>resumen agregado</a> y
-          <a href={`${base}data/source.json`}>JSON fuente extraído</a>.
+          <a href={`${assetBase}data/projects.geojson`}>GeoJSON principal</a>,
+          <a href={`${assetBase}data/summary.json`}>resumen agregado</a> y
+          <a href={`${assetBase}data/source.json`}>JSON fuente extraído</a>.
         </p>
       </article>
     </section>

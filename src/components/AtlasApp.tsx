@@ -45,6 +45,7 @@ type Summary = {
 };
 
 type Mode = 'points' | 'density';
+type LoadState = 'loading' | 'ready' | 'error';
 
 const money = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
 const integer = new Intl.NumberFormat('es-AR');
@@ -62,6 +63,11 @@ function statusLabel(status: string) {
 
 function uniq(values: string[]) {
   return Array.from(new Set(values)).sort((a, b) => a.localeCompare(b, 'es'));
+}
+
+function pathJoin(basePath: string, path: string) {
+  const cleanBase = basePath.endsWith('/') ? basePath : `${basePath}/`;
+  return `${cleanBase}${path.replace(/^\//, '')}`;
 }
 
 function Chart({ data, x, y, color, formatX }: { data: Array<Record<string, unknown>>; x: string; y: string; color?: string; formatX?: (value: number) => string }) {
@@ -95,6 +101,7 @@ function Chart({ data, x, y, color, formatX }: { data: Array<Record<string, unkn
 export default function AtlasApp({ basePath }: { basePath: string }) {
   const [geojson, setGeojson] = useState<FeatureCollection | null>(null);
   const [summary, setSummary] = useState<Summary | null>(null);
+  const [loadState, setLoadState] = useState<LoadState>('loading');
   const [selectedDeveloper, setSelectedDeveloper] = useState('todos');
   const [selectedStatus, setSelectedStatus] = useState('todos');
   const [selectedType, setSelectedType] = useState('todos');
@@ -104,14 +111,26 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
   const [selected, setSelected] = useState<ProjectFeature | null>(null);
   const mapNode = useRef<HTMLDivElement>(null);
   const map = useRef<Map | null>(null);
+  const assetBase = useMemo(() => (basePath.endsWith('/') ? basePath : `${basePath}/`), [basePath]);
 
   useEffect(() => {
+    setLoadState('loading');
     Promise.all([
-      fetch(`${basePath}data/projects.geojson`).then((response) => response.json()),
-      fetch(`${basePath}data/summary.json`).then((response) => response.json()),
+      fetch(pathJoin(basePath, 'data/projects.geojson')).then((response) => {
+        if (!response.ok) throw new Error(`No se pudo cargar projects.geojson (${response.status})`);
+        return response.json();
+      }),
+      fetch(pathJoin(basePath, 'data/summary.json')).then((response) => {
+        if (!response.ok) throw new Error(`No se pudo cargar summary.json (${response.status})`);
+        return response.json();
+      }),
     ]).then(([projects, stats]) => {
       setGeojson(projects);
       setSummary(stats);
+      setLoadState('ready');
+    }).catch((error) => {
+      console.error(error);
+      setLoadState('error');
     });
   }, [basePath]);
 
@@ -266,17 +285,19 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
   const visibleFeatures = filtered?.features ?? [];
   const topDevelopers = summary?.developers.slice().sort((a, b) => b.estimated_value_usd - a.estimated_value_usd).slice(0, 8) ?? [];
   const topZones = summary?.zones.slice().sort((a, b) => b.project_count - a.project_count).slice(0, 10) ?? [];
+  const projectLeaders = summary?.developers.slice().sort((a, b) => b.project_count - a.project_count).slice(0, 5) ?? [];
+  const valuedShare = summary ? Math.round((summary.totals.projects_with_value / summary.totals.projects) * 100) : 0;
   const selectedProperties = selected?.properties;
 
   return (
     <main>
       <section className="hero">
         <div className="hero-copy">
-          <p className="kicker">Atlas de poder inmobiliario urbano</p>
-          <h1>Quién concentra suelo, torres y renta urbana en Buenos Aires.</h1>
+          <p className="kicker">Atlas de poder inmobiliario urbano / v0.1</p>
+          <h1>Quién junta suelo, torres y renta en Buenos Aires.</h1>
           <p>
-            Un prototipo de data journalism para explorar desarrollos de CABA y AMBA por grupo, zona, activo,
-            estado de avance y escala económica estimada.
+            Un ensayo interactivo para recorrer desarrollos de CABA y AMBA por grupo empresario, zona,
+            tipo de activo, estado de avance y escala económica estimada.
           </p>
         </div>
         <div className="hero-stats" aria-label="Resumen del dataset">
@@ -284,6 +305,19 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
           <strong>{summary ? integer.format(summary.totals.developers) : '...'}</strong><span>desarrollistas</span>
           <strong>{summary ? formatMoney(summary.totals.estimated_value_usd) : '...'}</strong><span>valuación parcial</span>
         </div>
+      </section>
+
+      <section className="lede">
+        <p>
+          El relevamiento parte de carteras oficiales, prensa sectorial y portales de mercado. No intenta cerrar
+          una tasación definitiva: ordena indicios para mirar dónde se acumulan activos urbanos, qué actores se repiten
+          y qué zonas funcionan como reservas de valorización.
+        </p>
+        <p>
+          En esta primera versión la geografía mezcla direcciones, barrios y centroides aproximados. Esa imperfección
+          también informa: muchos proyectos son públicamente visibles como marca, pero no siempre como dato urbano
+          verificable.
+        </p>
       </section>
 
       <section className="atlas-shell">
@@ -295,7 +329,7 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
 
           <label>
             Desarrollista
-            <select value={selectedDeveloper} onChange={(event) => setSelectedDeveloper(event.target.value)}>
+            <select id="developer-filter" name="developer" value={selectedDeveloper} onChange={(event) => setSelectedDeveloper(event.target.value)}>
               <option value="todos">Todos</option>
               {facets.developers.map((developer) => <option key={developer.id} value={developer.id}>{developer.name}</option>)}
             </select>
@@ -303,7 +337,7 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
 
           <label>
             Estado
-            <select value={selectedStatus} onChange={(event) => setSelectedStatus(event.target.value)}>
+            <select id="status-filter" name="status" value={selectedStatus} onChange={(event) => setSelectedStatus(event.target.value)}>
               <option value="todos">Todos</option>
               {facets.statuses.map((status) => <option key={status} value={status}>{statusLabel(status)}</option>)}
             </select>
@@ -311,7 +345,7 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
 
           <label>
             Tipo
-            <select value={selectedType} onChange={(event) => setSelectedType(event.target.value)}>
+            <select id="type-filter" name="type" value={selectedType} onChange={(event) => setSelectedType(event.target.value)}>
               <option value="todos">Todos</option>
               {facets.types.map((type) => <option key={type} value={type}>{statusLabel(type)}</option>)}
             </select>
@@ -319,7 +353,7 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
 
           <label>
             Zona
-            <select value={selectedZone} onChange={(event) => setSelectedZone(event.target.value)}>
+            <select id="zone-filter" name="zone" value={selectedZone} onChange={(event) => setSelectedZone(event.target.value)}>
               <option value="todos">Todas</option>
               {facets.zones.map((zone) => <option key={zone} value={zone}>{zone}</option>)}
             </select>
@@ -327,7 +361,7 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
 
           <label>
             Valuación mínima: {formatMoney(minValue)}
-            <input type="range" min="0" max="800000000" step="25000000" value={minValue} onChange={(event) => setMinValue(Number(event.target.value))} />
+            <input id="valuation-filter" name="valuation" type="range" min="0" max="800000000" step="25000000" value={minValue} onChange={(event) => setMinValue(Number(event.target.value))} />
           </label>
 
           <div className="segmented" role="group" aria-label="Modo de mapa">
@@ -336,6 +370,9 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
           </div>
 
           <p className="visible-count">{integer.format(visibleFeatures.length)} proyectos visibles</p>
+          {loadState === 'error' && (
+            <p className="load-error">No se pudieron cargar los datos. Revisar la ruta pública de los JSON.</p>
+          )}
 
           <div className="legend">
             {facets.developers.map((developer) => (
@@ -345,6 +382,7 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
         </aside>
 
         <div className="map-wrap">
+          {loadState === 'loading' && <div className="map-placeholder">Cargando dataset y mapa...</div>}
           <div ref={mapNode} className="map" />
           {selectedProperties && (
             <article className="project-card">
@@ -365,46 +403,87 @@ export default function AtlasApp({ basePath }: { basePath: string }) {
         </div>
       </section>
 
-      <section className="narrative">
-        <article>
-          <p className="kicker">Lectura crítica</p>
-          <h2>La ciudad aparece como cartera.</h2>
-          <p>
-            El mapa no muestra solo obras: muestra concentración de capacidad financiera, acceso al suelo premium y
-            control de corredores donde la renta urbana se vuelve más intensa.
-          </p>
-        </article>
-        <article>
-          <p className="kicker">Concentración territorial</p>
-          <h2>Puerto Madero, Palermo, corredor norte y Tigre ordenan el tablero.</h2>
-          <p>
-            La densidad de puntos revela una geografía selectiva. Los grandes desarrollos aparecen en enclaves de alta
-            valorización, frentes de agua, centros corporativos y macroproyectos suburbanos.
-          </p>
-        </article>
+      <section className="story">
+        <div className="story-sticky">
+          <p className="kicker">Lectura del mapa</p>
+          <h2>La cartera inmobiliaria no se distribuye: se agrupa.</h2>
+          <ol>
+            {projectLeaders.map((developer) => (
+              <li key={developer.id}>
+                <span style={{ background: developer.color }} />
+                <strong>{developer.name}</strong>
+                <em>{developer.project_count} proyectos</em>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div className="story-copy">
+          <article>
+            <p className="kicker">1 / Corredores</p>
+            <h3>Puerto Madero, Palermo, Retiro-Catalinas, Núñez y Tigre concentran señales.</h3>
+            <p>
+              El patrón territorial no es una nube pareja sobre la metrópolis. El dataset se pega a frentes de agua,
+              áreas corporativas, barrios premium y urbanizaciones del corredor norte: lugares donde el suelo opera
+              como activo financiero antes que como soporte cotidiano de ciudad.
+            </p>
+          </article>
+          <article>
+            <p className="kicker">2 / Actores</p>
+            <h3>Los nombres cambian de proyecto, pero los grupos vuelven a aparecer.</h3>
+            <p>
+              La navegación por desarrollista permite ver carteras más que edificios aislados. IRSA, Consultatio,
+              RAGHSA, Vizora, GNV/Madero Harbour y otros grupos conectan oficinas, torres residenciales, shoppings,
+              hoteles y macrodesarrollos.
+            </p>
+          </article>
+          <article>
+            <p className="kicker">3 / Valuación</p>
+            <h3>La cifra económica existe, pero llega con huecos.</h3>
+            <p>
+              Solo {valuedShare}% de los proyectos tiene una valuación explícita o estimada en esta corrida. Por eso
+              los rankings muestran escala parcial: sirven para detectar órdenes de magnitud, no para cerrar balances.
+            </p>
+          </article>
+          <article>
+            <p className="kicker">4 / Método</p>
+            <h3>El dato incompleto también es parte de la investigación.</h3>
+            <p>
+              Cuando no hay geometría confiable, el punto queda a nivel barrio o zona. Cuando no hay comparable sólido,
+              la valuación queda vacía. La app conserva esas marcas para no transformar incertidumbre en precisión falsa.
+            </p>
+          </article>
+        </div>
       </section>
 
       <section className="charts">
         <article>
+          <p className="kicker">Escala económica</p>
           <h2>Ranking por valuación parcial</h2>
+          <p className="chart-note">Solo suma proyectos con valor capturado o estimado. Los activos sin base robusta quedan fuera.</p>
           <Chart data={topDevelopers as unknown as Array<Record<string, unknown>>} x="estimated_value_usd" y="name" color="#d7191c" formatX={(value) => formatMoney(value)} />
         </article>
         <article>
+          <p className="kicker">Territorio</p>
           <h2>Zonas con más proyectos</h2>
+          <p className="chart-note">Conteo de emprendimientos normalizados por zona o macrozona.</p>
           <Chart data={topZones as unknown as Array<Record<string, unknown>>} x="project_count" y="zone" color="#2c7bb6" />
         </article>
       </section>
 
       <section className="download-band">
         <div>
-          <p className="kicker">Base reutilizable</p>
-          <h2>Datos abiertos para seguir investigando.</h2>
-          <p>GeoJSON principal, resumen agregado y fuente extraída están disponibles para descarga y auditoría.</p>
+          <p className="kicker">Trazabilidad</p>
+          <h2>Descargar, auditar, corregir.</h2>
+          <p>
+            Los archivos sirven para revisar fuentes, mejorar coordenadas, rehacer gráficos o abrir issues de curación.
+            El repositorio queda linkeado como bitácora pública del método, no como adorno.
+          </p>
         </div>
         <div className="download-actions">
-          <a href={`${basePath}data/projects.geojson`}>GeoJSON</a>
-          <a href={`${basePath}data/summary.json`}>Resumen JSON</a>
-          <a href={`${basePath}metodologia/`}>Metodología</a>
+          <a href={pathJoin(assetBase, 'data/projects.geojson')}>GeoJSON</a>
+          <a href={pathJoin(assetBase, 'data/summary.json')}>Resumen JSON</a>
+          <a href={pathJoin(assetBase, 'metodologia/')}>Metodología</a>
+          <a href="https://github.com/mgaitan/poder-inmobiliario">Repo</a>
         </div>
       </section>
     </main>
