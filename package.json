@@ -1,0 +1,32 @@
+{
+  "name": "poder-inmobiliario",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run data && astro dev",
+    "build": "npm run data && astro check && astro build",
+    "preview": "astro preview",
+    "data": "tsx scripts/build-data.ts",
+    "validate:data": "tsx scripts/build-data.ts --check"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@astrojs/react": "^4.3.0",
+    "@observablehq/plot": "^0.6.17",
+    "astro": "^5.8.1",
+    "d3": "^7.9.0",
+    "maplibre-gl": "^5.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.25.48"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,5862 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "Desarrollos inmobiliarios en CABA y AMBA",
+    "version": "2026-05-27",
+    "coverage": "CABA + AMBA vinculado operativamente a Buenos Aires",
+    "currency": "USD",
+    "notes": "Best effort. Alta cobertura en portafolio vigente oficial; cobertura media en legados históricos y etapas poco indexadas.",
+    "generated_at": "2026-06-01T00:01:25.407Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "consultatio-catalinas-plaza",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3689,
+          -34.5934
+        ]
+      },
+      "properties": {
+        "id": "consultatio-catalinas-plaza",
+        "name": "Catalinas Plaza",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "operando",
+        "original_status": "finalizado_operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Retiro / Catalinas",
+        "city": "CABA",
+        "address": "Catalinas, Retiro/CABA",
+        "location_precision": "neighborhood",
+        "description": "Activo corporativo dentro de la cartera oficial vigente.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": "Sin comparable/fair value robusto capturado.",
+        "sources": [
+          {
+            "label": "consultatio.com.ar (cartera oficial)",
+            "url": "https://consultatio.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "retiro-catalinas",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-alem-plaza",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3721,
+          -34.6065
+        ]
+      },
+      "properties": {
+        "id": "consultatio-alem-plaza",
+        "name": "Alem Plaza",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "operando",
+        "original_status": "finalizado_operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Microcentro / San Nicolas",
+        "city": "CABA",
+        "address": "corredor Alem / microcentro, CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio corporativo vigente en cartera oficial.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "consultatio.com.ar",
+            "url": "https://consultatio.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "microcentro-san-nicolas",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-catalinas-norte",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.374023,
+          -34.591272
+        ]
+      },
+      "properties": {
+        "id": "consultatio-catalinas-norte",
+        "name": "Catalinas Norte",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "operando",
+        "original_status": "finalizado_operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Retiro / Catalinas",
+        "city": "CABA",
+        "address": "Catalinas Norte, CABA",
+        "location_precision": "neighborhood",
+        "description": "Activo corporativo listado por Consultatio.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "consultatio.com.ar",
+            "url": "https://consultatio.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "retiro-catalinas",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-nordelta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5805,
+          -34.4206
+        ]
+      },
+      "properties": {
+        "id": "consultatio-nordelta",
+        "name": "Nordelta",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "urbanizacion",
+          "residencial",
+          "comercial",
+          "servicios"
+        ],
+        "original_types": [
+          "urbanizacion",
+          "residencial",
+          "comercial",
+          "servicios"
+        ],
+        "zone": "Tigre",
+        "city": "Tigre",
+        "address": "Tigre, GBA Norte",
+        "location_precision": "approximate",
+        "description": "Masterplan urbano de gran escala dentro de la cartera oficial.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": "Megadesarrollo; conviene valuar por subproductos o barrios.",
+        "sources": [
+          {
+            "label": "consultatio.com.ar",
+            "url": "https://consultatio.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "tigre",
+          "urbanizacion",
+          "residencial",
+          "comercial",
+          "servicios"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-puertos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.8044,
+          -34.3405
+        ]
+      },
+      "properties": {
+        "id": "consultatio-puertos",
+        "name": "Puertos",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "urbanizacion",
+          "residencial",
+          "comercial",
+          "servicios"
+        ],
+        "original_types": [
+          "urbanizacion",
+          "residencial",
+          "comercial",
+          "servicios"
+        ],
+        "zone": "Escobar",
+        "city": "Escobar",
+        "address": "Escobar, GBA Norte",
+        "location_precision": "approximate",
+        "description": "Masterplan urbano dentro de la cartera actual.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "consultatio.com.ar",
+            "url": "https://consultatio.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "escobar",
+          "urbanizacion",
+          "residencial",
+          "comercial",
+          "servicios"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-oceana-puerto-madero",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3607,
+          -34.6125
+        ]
+      },
+      "properties": {
+        "id": "consultatio-oceana-puerto-madero",
+        "name": "Oceana Puerto Madero",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "finalizado_o_comercializacion_residual",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Puerto Madero, CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto residencial premium de la línea Oceana.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "consultatio.com.ar",
+            "url": "https://consultatio.com.ar"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          },
+          {
+            "label": "zonaprop.com.ar",
+            "url": "https://zonaprop.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-huergo-475",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4343,
+          -34.6076
+        ]
+      },
+      "properties": {
+        "id": "consultatio-huergo-475",
+        "name": "Huergo 475",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion_o_comercializacion",
+        "types": [
+          "mixto",
+          "residencial"
+        ],
+        "original_types": [
+          "mixto",
+          "residencial",
+          "trabajo_flexible"
+        ],
+        "zone": "CABA no especificado",
+        "city": "CABA",
+        "address": "Av. Ingeniero Huergo 475, CABA",
+        "location_precision": "unknown",
+        "description": "Proyecto frente a Puerto Madero y Paseo del Bajo.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "huergo475.ar",
+            "url": "https://huergo475.ar"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          },
+          {
+            "label": "zonaprop.com.ar",
+            "url": "https://zonaprop.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "caba-no-especificado",
+          "caba",
+          "mixto",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-oceana-nordelta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6508,
+          -34.4046
+        ]
+      },
+      "properties": {
+        "id": "consultatio-oceana-nordelta",
+        "name": "Oceana Nordelta",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Nordelta",
+        "city": "Tigre",
+        "address": "Nordelta, Tigre",
+        "location_precision": "approximate",
+        "description": "Línea Oceana dentro de Nordelta.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "consultatio.com.ar",
+            "url": "https://consultatio.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "nordelta",
+          "tigre",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-soldado-de-la-independencia-615",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4178,
+          -34.5875
+        ]
+      },
+      "properties": {
+        "id": "consultatio-soldado-de-la-independencia-615",
+        "name": "Soldado de la Independencia 615",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "pipeline",
+        "original_status": "pipeline",
+        "types": [
+          "terreno_desarrollo",
+          "residencial"
+        ],
+        "original_types": [
+          "terreno_desarrollo",
+          "residencial_premium"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Soldado de la Independencia 615, Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Lote adquirido por Consultatio en 2025 para nuevo desarrollo.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": 21000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "precio de compra del terreno",
+        "sources": [
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "palermo",
+          "caba",
+          "terreno-desarrollo",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-grand-bourg",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4151,
+          -34.5764
+        ]
+      },
+      "properties": {
+        "id": "consultatio-grand-bourg",
+        "name": "Grand Bourg",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Palermo Chico",
+        "city": "CABA",
+        "address": "Palermo Chico/CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre residencial histórica de Consultatio.",
+        "metrics": {
+          "floors": 14,
+          "units": 21
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3430,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "ambito.com",
+            "url": "https://ambito.com"
+          },
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          },
+          {
+            "label": "reporteinmobiliario.com",
+            "url": "https://reporteinmobiliario.com"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "palermo-chico",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-quartier-ocampo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.422923,
+          -34.585372
+        ]
+      },
+      "properties": {
+        "id": "consultatio-quartier-ocampo",
+        "name": "Quartier Ocampo",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto histórico desarrollado junto con Argencons.",
+        "metrics": {
+          "total_area_sqm": 23300
+        },
+        "total_area_sqm": 23300,
+        "estimated_value_usd": 79919000,
+        "usd_m2_proxy": 3430,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "ambito.com",
+            "url": "https://ambito.com"
+          },
+          {
+            "label": "argencons.com",
+            "url": "https://argencons.com"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "palermo",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "consultatio-torre-oro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.420294,
+          -34.590987
+        ]
+      },
+      "properties": {
+        "id": "consultatio-torre-oro",
+        "name": "Torre Oro",
+        "developer_id": "consultatio",
+        "developer_name": "Consultatio",
+        "principals": [
+          "Eduardo Costantini"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Oro 2835, Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre de oficinas histórica posterior a Grand Bourg.",
+        "metrics": {
+          "floors": 22
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": 18000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "inversión reportada al lanzamiento",
+        "sources": [
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          },
+          {
+            "label": "reporteinmobiliario.com",
+            "url": "https://reporteinmobiliario.com"
+          }
+        ],
+        "tags": [
+          "consultatio",
+          "palermo",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ribera-desarrollos-grupo-de-narvaez-al-rio",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.474,
+          -34.5357
+        ]
+      },
+      "properties": {
+        "id": "ribera-desarrollos-grupo-de-narvaez-al-rio",
+        "name": "Al Río",
+        "developer_id": "ribera-desarrollos-grupo-de-narvaez",
+        "developer_name": "Ribera Desarrollos / Grupo De Narváez",
+        "principals": [
+          "Francisco de Narváez",
+          "Carlos de Narváez"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial",
+          "hotel"
+        ],
+        "original_types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial",
+          "hotel",
+          "entretenimiento"
+        ],
+        "zone": "Vicente Lopez",
+        "city": "Vicente Lopez",
+        "address": "Av. del Libertador 101, Vicente López",
+        "location_precision": "street_level",
+        "description": "Megaproyecto de 16 hectáreas frente al río con masterplan de 600.000 m² y ejecución parcial/reformulación pública.",
+        "metrics": {
+          "land_area_hectares": 16,
+          "masterplan_area_sqm": 600000
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": 800000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "inversión total anunciada para el masterplan",
+        "sources": [
+          {
+            "label": "alrio.com.ar",
+            "url": "https://alrio.com.ar"
+          },
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          },
+          {
+            "label": "reporteinmobiliario.com",
+            "url": "https://reporteinmobiliario.com"
+          }
+        ],
+        "tags": [
+          "ribera-desarrollos-grupo-de-narvaez",
+          "vicente-lopez",
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial",
+          "hotel"
+        ],
+        "color": "#2c7bb6"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tglt-gcdi-astor-nunez",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4634,
+          -34.5485
+        ]
+      },
+      "properties": {
+        "id": "tglt-gcdi-astor-nunez",
+        "name": "Astor Núñez",
+        "developer_id": "tglt-gcdi",
+        "developer_name": "TGLT-GCDI",
+        "principals": [
+          "Nicolás Caputo",
+          "Eduardo Elsztain"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Nunez",
+        "city": "CABA",
+        "address": "Pico 2329, Núñez/CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre residencial de 30 pisos con 4.220 m² de áreas comunes y 274 cocheras.",
+        "metrics": {
+          "floors": 30,
+          "land_area_sqm": 4700,
+          "common_areas_sqm": 4220,
+          "units_area_range_sqm": "49-84",
+          "parking_spaces": 274
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3310,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "tglt.com",
+            "url": "https://tglt.com"
+          }
+        ],
+        "tags": [
+          "tglt-gcdi",
+          "nunez",
+          "caba",
+          "residencial"
+        ],
+        "color": "#fdae61"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tglt-gcdi-astor-palermo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.418258,
+          -34.584445
+        ]
+      },
+      "properties": {
+        "id": "tglt-gcdi-astor-palermo",
+        "name": "Astor Palermo",
+        "developer_id": "tglt-gcdi",
+        "developer_name": "TGLT-GCDI",
+        "principals": [
+          "Nicolás Caputo",
+          "Eduardo Elsztain"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Antonio Beruti 3351, Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre residencial de 26 pisos y 195 cocheras.",
+        "metrics": {
+          "floors": 26,
+          "land_area_sqm": 3207,
+          "units_area_range_sqm": "42-227",
+          "parking_spaces": 195
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3430,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "tglt.com",
+            "url": "https://tglt.com"
+          }
+        ],
+        "tags": [
+          "tglt-gcdi",
+          "palermo",
+          "caba",
+          "residencial"
+        ],
+        "color": "#fdae61"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tglt-gcdi-astor-san-telmo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3684,
+          -34.6217
+        ]
+      },
+      "properties": {
+        "id": "tglt-gcdi-astor-san-telmo",
+        "name": "Astor San Telmo",
+        "developer_id": "tglt-gcdi",
+        "developer_name": "TGLT-GCDI",
+        "principals": [
+          "Nicolás Caputo",
+          "Eduardo Elsztain"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion_o_comercializacion_no_confirmada",
+        "types": [
+          "residencial",
+          "comercial"
+        ],
+        "original_types": [
+          "residencial",
+          "comercial_en_pb"
+        ],
+        "zone": "San Telmo / Casco Historico",
+        "city": "CABA",
+        "address": "Av. Caseros 565, San Telmo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto con locales sobre Caseros/Bolívar/Perú; el extracto indexado no mostró leyenda clara de obra finalizada.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "tglt.com",
+            "url": "https://tglt.com"
+          }
+        ],
+        "tags": [
+          "tglt-gcdi",
+          "san-telmo-casco-historico",
+          "caba",
+          "residencial",
+          "comercial"
+        ],
+        "color": "#fdae61"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tglt-gcdi-forum-alcorta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4454,
+          -34.5589
+        ]
+      },
+      "properties": {
+        "id": "tglt-gcdi-forum-alcorta",
+        "name": "Forum Alcorta",
+        "developer_id": "tglt-gcdi",
+        "developer_name": "TGLT-GCDI",
+        "principals": [
+          "Nicolás Caputo",
+          "Eduardo Elsztain"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Bajo Belgrano",
+        "city": "CABA",
+        "address": "Juramento y Castañeda, Bajo Belgrano/CABA",
+        "location_precision": "neighborhood",
+        "description": "Conjunto de dos torres y un edificio bajo sobre manzana de 13.000 m².",
+        "metrics": {
+          "buildings": 3,
+          "land_area_sqm": 13000,
+          "units_area_range_sqm": "117-600",
+          "parking_spaces": 387
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3430,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "tglt.com",
+            "url": "https://tglt.com"
+          }
+        ],
+        "tags": [
+          "tglt-gcdi",
+          "bajo-belgrano",
+          "caba",
+          "residencial"
+        ],
+        "color": "#fdae61"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tglt-gcdi-forum-puerto-madero",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.365823,
+          -34.610372
+        ]
+      },
+      "properties": {
+        "id": "tglt-gcdi-forum-puerto-madero",
+        "name": "Forum Puerto Madero",
+        "developer_id": "tglt-gcdi",
+        "developer_name": "TGLT-GCDI",
+        "principals": [
+          "Nicolás Caputo",
+          "Eduardo Elsztain"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique IV, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio residencial finalizado en 2008, con jardín central, pileta cubierta y squash.",
+        "metrics": {
+          "units_area_range_sqm": "90-150",
+          "parking_spaces": 300
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "tglt.com",
+            "url": "https://tglt.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "tglt-gcdi",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#fdae61"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tglt-gcdi-venice-tigre",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.585623,
+          -34.418472
+        ]
+      },
+      "properties": {
+        "id": "tglt-gcdi-venice-tigre",
+        "name": "Venice Tigre",
+        "developer_id": "tglt-gcdi",
+        "developer_name": "TGLT-GCDI",
+        "principals": [
+          "Nicolás Caputo",
+          "Eduardo Elsztain"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "urbanizacion",
+          "mixto"
+        ],
+        "original_types": [
+          "urbanizacion_residencial",
+          "townhouses",
+          "nautica"
+        ],
+        "zone": "Tigre",
+        "city": "Tigre",
+        "address": "Tigre, sobre Río Luján",
+        "location_precision": "approximate",
+        "description": "Urbanización de 32 hectáreas y 500 m de frente al río. Las fuentes públicas muestran varias etapas listas y otras en cierre.",
+        "metrics": {
+          "land_area_hectares": 32,
+          "river_front_m": 500
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": [
+          2262,
+          2453
+        ],
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "tglt.com",
+            "url": "https://tglt.com"
+          },
+          {
+            "label": "venice.com.ar",
+            "url": "https://venice.com.ar"
+          },
+          {
+            "label": "mudafy.com.ar",
+            "url": "https://mudafy.com.ar"
+          }
+        ],
+        "tags": [
+          "tglt-gcdi",
+          "tigre",
+          "urbanizacion",
+          "mixto"
+        ],
+        "color": "#fdae61"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-centro-empresarial-libertador",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.468523,
+          -34.546372
+        ]
+      },
+      "properties": {
+        "id": "raghsa-centro-empresarial-libertador",
+        "name": "Centro Empresarial Libertador",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_aaa"
+        ],
+        "zone": "Nunez",
+        "city": "CABA",
+        "address": "Av. del Libertador 7208, Núñez/CABA",
+        "location_precision": "neighborhood",
+        "description": "Mayor desarrollo de la firma; LEED Gold.",
+        "metrics": {
+          "floors": 26,
+          "total_area_sqm": 100000,
+          "rentable_area_sqm": 60222,
+          "parking_spaces": 850
+        },
+        "total_area_sqm": 100000,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "nunez",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-centro-empresarial-nunez",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.465894,
+          -34.551987
+        ]
+      },
+      "properties": {
+        "id": "raghsa-centro-empresarial-nunez",
+        "name": "Centro Empresarial Núñez",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "operando",
+        "original_status": "operando_o_apertura_reciente",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_aaa"
+        ],
+        "zone": "Nunez",
+        "city": "CABA",
+        "address": "Núñez/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio de 17 pisos con foco LEED/WELL.",
+        "metrics": {
+          "floors": 17,
+          "total_area_sqm": 50000,
+          "parking_spaces": 282
+        },
+        "total_area_sqm": 50000,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "nunez",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-955-belgrano-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3788,
+          -34.6124
+        ]
+      },
+      "properties": {
+        "id": "raghsa-955-belgrano-office",
+        "name": "955 Belgrano Office",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_aaa"
+        ],
+        "zone": "Montserrat",
+        "city": "CABA",
+        "address": "Av. Belgrano 955, CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre AAA inaugurada en 2014.",
+        "metrics": {
+          "floors": 30,
+          "total_area_sqm": 53200,
+          "rentable_area_sqm": 30506,
+          "parking_spaces": 354
+        },
+        "total_area_sqm": 53200,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "montserrat",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-madero-office",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.363194,
+          -34.615987
+        ]
+      },
+      "properties": {
+        "id": "raghsa-madero-office",
+        "name": "Madero Office",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_aaa"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Cecilia Grierson 355, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio AAA, primer LEED del país.",
+        "metrics": {
+          "floors": 26,
+          "total_area_sqm": 64800,
+          "rentable_area_sqm": 33802,
+          "parking_spaces": 571
+        },
+        "total_area_sqm": 64800,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "puerto-madero",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-madero-riverside",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.361158,
+          -34.609445
+        ]
+      },
+      "properties": {
+        "id": "raghsa-madero-riverside",
+        "name": "Madero Riverside",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado_vendido",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_aaa"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Cecilia Grierson 255, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio AAA, 100% vendido según ficha oficial.",
+        "metrics": {
+          "floors": 8,
+          "total_area_sqm": 28300,
+          "rentable_area_sqm": 16024
+        },
+        "total_area_sqm": 28300,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "puerto-madero",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-344-san-martin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.377223,
+          -34.604372
+        ]
+      },
+      "properties": {
+        "id": "raghsa-344-san-martin",
+        "name": "344 San Martín",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas",
+          "comercial"
+        ],
+        "original_types": [
+          "oficinas",
+          "comercial"
+        ],
+        "zone": "Microcentro / San Nicolas",
+        "city": "CABA",
+        "address": "San Martín 344 / Florida, microcentro/CABA",
+        "location_precision": "neighborhood",
+        "description": "Conjunto con torre de oficinas, block de oficinas y tienda comercial.",
+        "metrics": {
+          "floors": 29,
+          "total_area_sqm": 48000,
+          "rentable_area_sqm": 21667
+        },
+        "total_area_sqm": 48000,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "microcentro-san-nicolas",
+          "caba",
+          "oficinas",
+          "comercial"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-edificio-plaza-san-martin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.371394,
+          -34.596887
+        ]
+      },
+      "properties": {
+        "id": "raghsa-edificio-plaza-san-martin",
+        "name": "Edificio Plaza San Martín",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_aaa"
+        ],
+        "zone": "Retiro / Catalinas",
+        "city": "CABA",
+        "address": "Maipú 1210 / Arenales 707, Retiro/CABA",
+        "location_precision": "neighborhood",
+        "description": "Activo corporativo renovado integralmente en 2018.",
+        "metrics": {
+          "floors": 11,
+          "total_area_sqm": 32800,
+          "rentable_area_sqm": 16490
+        },
+        "total_area_sqm": 32800,
+        "estimated_value_usd": 8000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "inversión de renovación",
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "retiro-catalinas",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-le-parc-alcorta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.420223,
+          -34.574272
+        ]
+      },
+      "properties": {
+        "id": "raghsa-le-parc-alcorta",
+        "name": "Le Parc Alcorta",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado_vendido",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Palermo Chico",
+        "city": "CABA",
+        "address": "Av. Figueroa Alcorta 3535, Palermo Chico/CABA",
+        "location_precision": "neighborhood",
+        "description": "Dos torres residenciales premium.",
+        "metrics": {
+          "towers": 2,
+          "units": 126,
+          "total_area_sqm": 79600
+        },
+        "total_area_sqm": 79600,
+        "estimated_value_usd": 273028000,
+        "usd_m2_proxy": 3430,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "palermo-chico",
+          "caba",
+          "residencial"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-le-parc-madero",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.367636,
+          -34.613232
+        ]
+      },
+      "properties": {
+        "id": "raghsa-le-parc-madero",
+        "name": "Le Parc Madero",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado_vendido",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Azucena Villaflor 550, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Tres torres de 43 pisos en Dique III.",
+        "metrics": {
+          "towers": 3,
+          "floors_per_tower": 43,
+          "units": 462,
+          "total_area_sqm": 100000
+        },
+        "total_area_sqm": 100000,
+        "estimated_value_usd": 614000000,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "raghsa-le-parc-residential-tower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.424736,
+          -34.588232
+        ]
+      },
+      "properties": {
+        "id": "raghsa-le-parc-residential-tower",
+        "name": "Le Parc Residential Tower",
+        "developer_id": "raghsa",
+        "developer_name": "RAGHSA",
+        "principals": [
+          "Moisés Khafif"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Demaría 4550, Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre residencial icónica de 50 pisos.",
+        "metrics": {
+          "floors": 50,
+          "units": 90,
+          "total_area_sqm": 66700
+        },
+        "total_area_sqm": 66700,
+        "estimated_value_usd": 228781000,
+        "usd_m2_proxy": 3430,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "raghsa.com.ar",
+            "url": "https://raghsa.com.ar"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "raghsa",
+          "palermo",
+          "caba",
+          "residencial"
+        ],
+        "color": "#1a9641"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-200-della-paolera",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.369358,
+          -34.590345
+        ]
+      },
+      "properties": {
+        "id": "irsa-200-della-paolera",
+        "name": "200 Della Paolera",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_a_plus"
+        ],
+        "zone": "Retiro / Catalinas",
+        "city": "CABA",
+        "address": "Carlos Della Paolera 261, Catalinas/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio A+ inaugurado en 2022.",
+        "metrics": {
+          "abl_sqm": 35000
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "retiro-catalinas",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-dot-building",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4864,
+          -34.5452
+        ]
+      },
+      "properties": {
+        "id": "irsa-dot-building",
+        "name": "DOT Building",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Saavedra",
+        "city": "CABA",
+        "address": "Saavedra/CABA",
+        "location_precision": "neighborhood",
+        "description": "Office building junto a DOT.",
+        "metrics": {
+          "gla_sqm": 11242
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "saavedra",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-philips-workplace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.491523,
+          -34.543072
+        ]
+      },
+      "properties": {
+        "id": "irsa-philips-workplace",
+        "name": "Philips Workplace",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "coworking",
+          "oficinas"
+        ],
+        "original_types": [
+          "coworking",
+          "oficinas"
+        ],
+        "zone": "Saavedra",
+        "city": "CABA",
+        "address": "Polo DOT, Saavedra/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio/campus con 8.000 m² de ABL y potencial remanente.",
+        "metrics": {
+          "abl_sqm": 8000,
+          "remaining_buildable_sqm": 20000
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "saavedra",
+          "caba",
+          "coworking",
+          "oficinas"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-edificio-zetta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.488894,
+          -34.548687
+        ]
+      },
+      "properties": {
+        "id": "irsa-edificio-zetta",
+        "name": "Edificio Zetta",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Saavedra",
+        "city": "CABA",
+        "address": "Polo DOT, Saavedra/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio de once pisos inaugurado en 2019.",
+        "metrics": {
+          "floors": 11
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "saavedra",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-intercontinental-plaza",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.383923,
+          -34.610272
+        ]
+      },
+      "properties": {
+        "id": "irsa-intercontinental-plaza",
+        "name": "Intercontinental Plaza",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Montserrat",
+        "city": "CABA",
+        "address": "Montserrat/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio de oficinas con participación IRSA.",
+        "metrics": {
+          "gla_sqm": 22535,
+          "irsa_ownership_pct": 29
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "montserrat",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-intercontinental-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.381294,
+          -34.615887
+        ]
+      },
+      "properties": {
+        "id": "irsa-intercontinental-hotel",
+        "name": "Intercontinental Hotel",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "hotel"
+        ],
+        "original_types": [
+          "hotel"
+        ],
+        "zone": "Montserrat",
+        "city": "CABA",
+        "address": "Montserrat/CABA",
+        "location_precision": "neighborhood",
+        "description": "Hotel de 313 habitaciones.",
+        "metrics": {
+          "rooms": 313,
+          "irsa_ownership_pct": 51
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "montserrat",
+          "caba",
+          "hotel"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-hotel-libertador",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.375836,
+          -34.594132
+        ]
+      },
+      "properties": {
+        "id": "irsa-hotel-libertador",
+        "name": "Hotel Libertador",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "hotel"
+        ],
+        "original_types": [
+          "hotel"
+        ],
+        "zone": "Retiro / Catalinas",
+        "city": "CABA",
+        "address": "Centro/Retiro/CABA",
+        "location_precision": "neighborhood",
+        "description": "Hotel corporativo de 200 habitaciones.",
+        "metrics": {
+          "rooms": 200
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "retiro-catalinas",
+          "caba",
+          "hotel"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-dot-baires-shopping",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.486858,
+          -34.542145
+        ]
+      },
+      "properties": {
+        "id": "irsa-dot-baires-shopping",
+        "name": "DOT Baires Shopping",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "shopping_center"
+        ],
+        "original_types": [
+          "shopping_center"
+        ],
+        "zone": "Saavedra",
+        "city": "CABA",
+        "address": "Saavedra/CABA",
+        "location_precision": "neighborhood",
+        "description": "Shopping inaugurado en 2009.",
+        "metrics": {
+          "covered_area_sqm": 173000,
+          "leasable_area_sqm": 48805,
+          "premises": 150
+        },
+        "total_area_sqm": 173000,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "saavedra",
+          "caba",
+          "shopping-center"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-abasto-shopping",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.439423,
+          -34.605472
+        ]
+      },
+      "properties": {
+        "id": "irsa-abasto-shopping",
+        "name": "Abasto Shopping",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "shopping_center"
+        ],
+        "original_types": [
+          "shopping_center"
+        ],
+        "zone": "CABA no especificado",
+        "city": "CABA",
+        "address": "Abasto/CABA",
+        "location_precision": "unknown",
+        "description": "Shopping en edificio histórico.",
+        "metrics": {
+          "floor_area_sqm": 120000,
+          "rentable_area_sqm": 40470
+        },
+        "total_area_sqm": 120000,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "caba-no-especificado",
+          "caba",
+          "shopping-center"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-alto-palermo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.416761,
+          -34.589942
+        ]
+      },
+      "properties": {
+        "id": "irsa-alto-palermo",
+        "name": "Alto Palermo",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "shopping_center"
+        ],
+        "original_types": [
+          "shopping_center"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Coronel Díaz y Santa Fe, Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Shopping icónico del portafolio.",
+        "metrics": {
+          "surface_area_sqm": 69029,
+          "premises": 142
+        },
+        "total_area_sqm": 69029,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "palermo",
+          "caba",
+          "shopping-center"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-alcorta-shopping",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.417594,
+          -34.579887
+        ]
+      },
+      "properties": {
+        "id": "irsa-alcorta-shopping",
+        "name": "Alcorta Shopping",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "shopping_center"
+        ],
+        "original_types": [
+          "shopping_center"
+        ],
+        "zone": "Palermo Chico",
+        "city": "CABA",
+        "address": "Palermo Chico/CABA",
+        "location_precision": "neighborhood",
+        "description": "Centro comercial premium.",
+        "metrics": {
+          "floor_area_sqm": 87553,
+          "leasable_area_sqm": 15876
+        },
+        "total_area_sqm": 87553,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "palermo-chico",
+          "caba",
+          "shopping-center"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-patio-bullrich",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3946,
+          -34.5907
+        ]
+      },
+      "properties": {
+        "id": "irsa-patio-bullrich",
+        "name": "Patio Bullrich",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "shopping_center"
+        ],
+        "original_types": [
+          "shopping_center"
+        ],
+        "zone": "Recoleta",
+        "city": "CABA",
+        "address": "Recoleta/CABA",
+        "location_precision": "neighborhood",
+        "description": "Shopping patrimonial remodelado.",
+        "metrics": {
+          "floor_area_sqm": 29982,
+          "rentable_area_sqm": 11783
+        },
+        "total_area_sqm": 29982,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "recoleta",
+          "caba",
+          "shopping-center"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-distrito-arcos",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.421872,
+          -34.582768
+        ]
+      },
+      "properties": {
+        "id": "irsa-distrito-arcos",
+        "name": "Distrito Arcos",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "comercial"
+        ],
+        "original_types": [
+          "outlet_retail"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Outlet premium del portafolio.",
+        "metrics": {
+          "abl_sqm": 11170
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "palermo",
+          "caba",
+          "comercial"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-alto-avellaneda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3651,
+          -34.6611
+        ]
+      },
+      "properties": {
+        "id": "irsa-alto-avellaneda",
+        "name": "Alto Avellaneda",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "shopping_center"
+        ],
+        "original_types": [
+          "shopping_center"
+        ],
+        "zone": "Avellaneda",
+        "city": "Avellaneda",
+        "address": "Avellaneda, GBA Sur",
+        "location_precision": "approximate",
+        "description": "Shopping dominante del sur metropolitano.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "avellaneda",
+          "shopping-center"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-edificio-del-plata",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.374594,
+          -34.609987
+        ]
+      },
+      "properties": {
+        "id": "irsa-edificio-del-plata",
+        "name": "Edificio Del Plata",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "estado_no_confirmado",
+        "original_status": "desarrollo_o_reconversion",
+        "types": [
+          "mixto"
+        ],
+        "original_types": [
+          "mixto"
+        ],
+        "zone": "Microcentro / San Nicolas",
+        "city": "CABA",
+        "address": "San Nicolás/CABA",
+        "location_precision": "neighborhood",
+        "description": "Reconversión del ex Mercado del Plata.",
+        "metrics": {
+          "total_area_sqm": 64631.23
+        },
+        "total_area_sqm": 64631.23,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "microcentro-san-nicolas",
+          "caba",
+          "mixto"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-manzana-35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.441,
+          -34.6162
+        ]
+      },
+      "properties": {
+        "id": "irsa-manzana-35",
+        "name": "Manzana 35",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "estado_no_confirmado",
+        "original_status": "en_desarrollo",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Caballito",
+        "city": "CABA",
+        "address": "Vila Caballito/CABA",
+        "location_precision": "neighborhood",
+        "description": "Complejo residencial con grandes áreas verdes.",
+        "metrics": {
+          "total_surface_sqm": 9800,
+          "landscaped_area_sqm": 6500
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "caballito",
+          "caba",
+          "residencial"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-nexo-dot",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.493336,
+          -34.545932
+        ]
+      },
+      "properties": {
+        "id": "irsa-nexo-dot",
+        "name": "Nexo DOT",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "estado_no_confirmado",
+        "original_status": "en_desarrollo",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Saavedra",
+        "city": "CABA",
+        "address": "Saavedra/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto residencial dentro del Polo DOT.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "saavedra",
+          "caba",
+          "residencial"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-beruti",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.421891,
+          -34.589985
+        ]
+      },
+      "properties": {
+        "id": "irsa-beruti",
+        "name": "Beruti",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "pipeline",
+        "original_status": "pipeline",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "desarrollo_residencial_o_mixto"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "frente a Alto Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "Terreno/proyecto con 8.900 m² edificables.",
+        "metrics": {
+          "buildable_area_sqm": 8900
+        },
+        "total_area_sqm": 8900,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "palermo",
+          "caba",
+          "residencial"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-polo-dot-exa-giga-y-expansion-philips",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.485361,
+          -34.547642
+        ]
+      },
+      "properties": {
+        "id": "irsa-polo-dot-exa-giga-y-expansion-philips",
+        "name": "Polo DOT (Exa, Giga y expansión Philips)",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "pipeline",
+        "original_status": "pipeline_por_etapas",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Saavedra",
+        "city": "CABA",
+        "address": "Saavedra/CABA",
+        "location_precision": "neighborhood",
+        "description": "Suma nuevos edificios de oficinas y expansión del campus.",
+        "metrics": {
+          "planned_office_area_sqm": 33485
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "saavedra",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "irsa-costa-urbana-ramblas-del-plata",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3467,
+          -34.6315
+        ]
+      },
+      "properties": {
+        "id": "irsa-costa-urbana-ramblas-del-plata",
+        "name": "Costa Urbana / Ramblas del Plata",
+        "developer_id": "irsa",
+        "developer_name": "IRSA",
+        "principals": [
+          "Eduardo Elsztain"
+        ],
+        "status": "pipeline",
+        "original_status": "pipeline_en_ejecucion_inicial",
+        "types": [
+          "mixto"
+        ],
+        "original_types": [
+          "mega_desarrollo_urbano",
+          "mixto"
+        ],
+        "zone": "Costanera Sur",
+        "city": "CABA",
+        "address": "Costanera Sur / ex Ciudad Deportiva, CABA",
+        "location_precision": "approximate",
+        "description": "Macroproyecto urbano del borde sur; la propia web del grupo muestra denominación pública variable según página/etapa.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "irsa.com.ar",
+            "url": "https://irsa.com.ar"
+          }
+        ],
+        "tags": [
+          "irsa",
+          "costanera-sur",
+          "caba",
+          "mixto"
+        ],
+        "color": "#7b3294"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newside-gnv-group-madero-harbour",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.359661,
+          -34.614942
+        ]
+      },
+      "properties": {
+        "id": "newside-gnv-group-madero-harbour",
+        "name": "Madero Harbour",
+        "developer_id": "newside-gnv-group",
+        "developer_name": "Newside / GNV Group",
+        "principals": [
+          "Jorge Ginevra",
+          "Alejandro Ginevra"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial",
+          "servicios"
+        ],
+        "original_types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "retail",
+          "servicios"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 1, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Distrito de usos mixtos sobre 8 hectáreas. Las fuentes del ecosistema GNV/Madero Harbour difieren en m² construidos publicados (80.000 vs 110.000).",
+        "metrics": {
+          "land_area_hectares": 8,
+          "total_surface_sqm": 500000,
+          "built_surface_sqm_public_range": "80000-110000"
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": 725000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "US$300M invertidos + US$400-450M adicionales publicados",
+        "sources": [
+          {
+            "label": "gnvgroup.com",
+            "url": "https://gnvgroup.com"
+          },
+          {
+            "label": "maderoharbour.com",
+            "url": "https://maderoharbour.com"
+          },
+          {
+            "label": "areasglobales.com.ar",
+            "url": "https://areasglobales.com.ar"
+          },
+          {
+            "label": "lideargentina.com",
+            "url": "https://lideargentina.com"
+          }
+        ],
+        "tags": [
+          "newside-gnv-group",
+          "puerto-madero",
+          "caba",
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial",
+          "servicios"
+        ],
+        "color": "#008080"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newside-gnv-group-world-trade-center-buenos-aires-i-iv",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.364772,
+          -34.607768
+        ]
+      },
+      "properties": {
+        "id": "newside-gnv-group-world-trade-center-buenos-aires-i-iv",
+        "name": "World Trade Center Buenos Aires I-IV",
+        "developer_id": "newside-gnv-group",
+        "developer_name": "Newside / GNV Group",
+        "principals": [
+          "Jorge Ginevra",
+          "Alejandro Ginevra"
+        ],
+        "status": "operando",
+        "original_status": "finalizado_operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Madero Harbour, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Cuatro torres de oficinas con licencia WTC.",
+        "metrics": {
+          "wtc_i_salable_sqm": 10989,
+          "wtc_ii_salable_sqm": 11425,
+          "wtc_iii_salable_sqm": 2655,
+          "wtc_iv_salable_sqm": 2655
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "gnvgroup.com",
+            "url": "https://gnvgroup.com"
+          }
+        ],
+        "tags": [
+          "newside-gnv-group",
+          "puerto-madero",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#008080"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newside-gnv-group-harbour-residences",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.364791,
+          -34.614985
+        ]
+      },
+      "properties": {
+        "id": "newside-gnv-group-harbour-residences",
+        "name": "Harbour Residences",
+        "developer_id": "newside-gnv-group",
+        "developer_name": "Newside / GNV Group",
+        "principals": [
+          "Jorge Ginevra",
+          "Alejandro Ginevra"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Madero Harbour, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio residencial con studios, 1 y 2 dormitorios y penthouses.",
+        "metrics": {
+          "salable_area_sqm": 8828,
+          "units": 102
+        },
+        "total_area_sqm": 8828,
+        "estimated_value_usd": 54203920,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "gnvgroup.com",
+            "url": "https://gnvgroup.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "newside-gnv-group",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#008080"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newside-gnv-group-harbour-house",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.360541,
+          -34.611419
+        ]
+      },
+      "properties": {
+        "id": "newside-gnv-group-harbour-house",
+        "name": "Harbour House",
+        "developer_id": "newside-gnv-group",
+        "developer_name": "Newside / GNV Group",
+        "principals": [
+          "Jorge Ginevra",
+          "Alejandro Ginevra"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Madero Harbour, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio con unidades de 1 a 4 dormitorios y penthouses.",
+        "metrics": {
+          "salable_area_sqm": 10341,
+          "units": 70
+        },
+        "total_area_sqm": 10341,
+        "estimated_value_usd": 63493740,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "gnvgroup.com",
+            "url": "https://gnvgroup.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "newside-gnv-group",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#008080"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newside-gnv-group-harbour-tower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.366735,
+          -34.611165
+        ]
+      },
+      "properties": {
+        "id": "newside-gnv-group-harbour-tower",
+        "name": "Harbour Tower",
+        "developer_id": "newside-gnv-group",
+        "developer_name": "Newside / GNV Group",
+        "principals": [
+          "Jorge Ginevra",
+          "Alejandro Ginevra"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Madero Harbour, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre de 52 pisos y 194 m diseñada por Carlos Ott.",
+        "metrics": {
+          "floors": 52,
+          "height_m": 194,
+          "salable_area_sqm": 28047,
+          "units": 217
+        },
+        "total_area_sqm": 28047,
+        "estimated_value_usd": 172208580,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "gnvgroup.com",
+            "url": "https://gnvgroup.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "newside-gnv-group",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#008080"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newside-gnv-group-osten-tower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.361868,
+          -34.615987
+        ]
+      },
+      "properties": {
+        "id": "newside-gnv-group-osten-tower",
+        "name": "Osten Tower",
+        "developer_id": "newside-gnv-group",
+        "developer_name": "Newside / GNV Group",
+        "principals": [
+          "Jorge Ginevra",
+          "Alejandro Ginevra"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Madero Harbour, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Primera branded residence Osten dentro del distrito.",
+        "metrics": {
+          "floors": 26,
+          "salable_area_sqm": 14770,
+          "units": 168
+        },
+        "total_area_sqm": 14770,
+        "estimated_value_usd": 90687800,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "gnvgroup.com",
+            "url": "https://gnvgroup.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "newside-gnv-group",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#008080"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "newside-gnv-group-osten-tower-ii",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.362243,
+          -34.608493
+        ]
+      },
+      "properties": {
+        "id": "newside-gnv-group-osten-tower-ii",
+        "name": "Osten Tower II",
+        "developer_id": "newside-gnv-group",
+        "developer_name": "Newside / GNV Group",
+        "principals": [
+          "Jorge Ginevra",
+          "Alejandro Ginevra"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Segunda torre Osten: 33 pisos y 205 unidades de 40 a 330 m².",
+        "metrics": {
+          "floors": 33,
+          "units": 205,
+          "units_area_range_sqm": "40-330"
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": 95000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "inversión publicada al inicio formal de obra",
+        "sources": [
+          {
+            "label": "infoconstruccion.com.ar",
+            "url": "https://infoconstruccion.com.ar"
+          },
+          {
+            "label": "gnvgroup.com",
+            "url": "https://gnvgroup.com"
+          }
+        ],
+        "tags": [
+          "newside-gnv-group",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#008080"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-remeros-beach",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.582994,
+          -34.424087
+        ]
+      },
+      "properties": {
+        "id": "vizora-remeros-beach",
+        "name": "Remeros Beach",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "urbanizacion",
+          "mixto",
+          "comercial"
+        ],
+        "original_types": [
+          "urbanizacion_residencial",
+          "laguna",
+          "comercial",
+          "wellness"
+        ],
+        "zone": "Tigre",
+        "city": "Tigre",
+        "address": "Camino de los Remeros 1697/1585, Tigre",
+        "location_precision": "approximate",
+        "description": "Proyecto de 17 hectáreas con laguna Crystal Lagoons de 3,5 hectáreas.",
+        "metrics": {
+          "land_area_hectares": 17,
+          "lagoon_area_hectares": 3.5
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "remerosbeach.com",
+            "url": "https://remerosbeach.com"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "tigre",
+          "urbanizacion",
+          "mixto",
+          "comercial"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-unica-by-pininfarina",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.367437,
+          -34.614781
+        ]
+      },
+      "properties": {
+        "id": "vizora-unica-by-pininfarina",
+        "name": "UNICA by Pininfarina",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial",
+          "comercial"
+        ],
+        "original_types": [
+          "residencial_premium",
+          "retail_gastronomico"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto premium con diseño Pininfarina.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "unicamadero.com",
+            "url": "https://unicamadero.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "puerto-madero",
+          "caba",
+          "residencial",
+          "comercial"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-the-link-towers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.358714,
+          -34.613552
+        ]
+      },
+      "properties": {
+        "id": "vizora-the-link-towers",
+        "name": "The Link Towers",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "comercializacion_vigente_estado_final_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Juana Manso 1801, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Dos torres Adán y Eva; desarrollo conjunto con Fernández Prieto.",
+        "metrics": {
+          "towers": 2,
+          "floors_per_tower": 33,
+          "units": 264
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "thelinktowers.com",
+            "url": "https://thelinktowers.com"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-zencity",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36511,
+          -34.610209
+        ]
+      },
+      "properties": {
+        "id": "vizora-zencity",
+        "name": "Zéncity",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial"
+        ],
+        "original_types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Rosario Vera Peñaloza 599, Dique 1, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Megaemprendimiento multietapa desarrollado junto con Fernández Prieto.",
+        "metrics": {
+          "buildings_public_description": "4-5 según fuente"
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "bmaestudio.com.ar",
+            "url": "https://bmaestudio.com.ar"
+          },
+          {
+            "label": "reporteinmobiliario.com",
+            "url": "https://reporteinmobiliario.com"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "puerto-madero",
+          "caba",
+          "mixto",
+          "residencial",
+          "oficinas",
+          "comercial"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-arboris-las-lomas",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5197,
+          -34.4779
+        ]
+      },
+      "properties": {
+        "id": "vizora-arboris-las-lomas",
+        "name": "Árboris Las Lomas",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "San Isidro",
+        "city": "San Isidro",
+        "address": "Don Bosco 1499/1405, San Isidro",
+        "location_precision": "approximate",
+        "description": "Complejo residencial de referencia del formato Árboris.",
+        "metrics": {
+          "total_area_sqm": 55230
+        },
+        "total_area_sqm": 55230,
+        "estimated_value_usd": 255632055,
+        "usd_m2_proxy": [
+          4312,
+          4945
+        ],
+        "valuation_method": "project_whole_estimate_range",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "arborislaslomas.com.ar",
+            "url": "https://arborislaslomas.com.ar"
+          },
+          {
+            "label": "zonaprop.com.ar",
+            "url": "https://zonaprop.com.ar"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "san-isidro",
+          "residencial"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-arboris-la-horqueta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.553,
+          -34.4612
+        ]
+      },
+      "properties": {
+        "id": "vizora-arboris-la-horqueta",
+        "name": "Árboris La Horqueta",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "San Fernando",
+        "city": "San Fernando",
+        "address": "La Horqueta / San Fernando",
+        "location_precision": "approximate",
+        "description": "Segundo gran complejo residencial de la línea Árboris.",
+        "metrics": {
+          "total_area_sqm": 32810
+        },
+        "total_area_sqm": 32810,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "viviarboris.com.ar",
+            "url": "https://viviarboris.com.ar"
+          },
+          {
+            "label": "criba.com.ar",
+            "url": "https://criba.com.ar"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "san-fernando",
+          "residencial"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-banco-macro-sede-central",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.367861,
+          -34.595842
+        ]
+      },
+      "properties": {
+        "id": "vizora-banco-macro-sede-central",
+        "name": "Banco Macro - Sede Central",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "operando",
+        "original_status": "finalizado_operando",
+        "types": [
+          "oficinas"
+        ],
+        "original_types": [
+          "oficinas_corporativas"
+        ],
+        "zone": "Retiro / Catalinas",
+        "city": "CABA",
+        "address": "Catalinas Norte/CABA",
+        "location_precision": "neighborhood",
+        "description": "Vizora informa haber desarrollado, dirigido y gerenciado la sede central del Banco Macro, proyecto de César Pelli.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "retiro-catalinas",
+          "caba",
+          "oficinas"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-madero-walk",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.363905,
+          -34.615624
+        ]
+      },
+      "properties": {
+        "id": "vizora-madero-walk",
+        "name": "Madero Walk",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "operando",
+        "original_status": "operando_o_inauguracion_reciente",
+        "types": [
+          "mixto",
+          "gastronomia",
+          "comercial"
+        ],
+        "original_types": [
+          "eventos",
+          "gastronomia",
+          "comercial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 1, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Espacio flotante para eventos; la prensa reciente lo presenta como primer salón flotante de América Latina.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "lamoretta.com.ar",
+            "url": "https://lamoretta.com.ar"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "puerto-madero",
+          "caba",
+          "mixto",
+          "gastronomia",
+          "comercial"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "vizora-mercados-del-delta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.580958,
+          -34.417545
+        ]
+      },
+      "properties": {
+        "id": "vizora-mercados-del-delta",
+        "name": "Mercados del Delta",
+        "developer_id": "vizora",
+        "developer_name": "Vizora",
+        "principals": [
+          "Jorge Brito",
+          "Milagros Brito"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "comercial",
+          "gastronomia",
+          "cultural"
+        ],
+        "original_types": [
+          "comercial",
+          "gastronomia",
+          "cultural"
+        ],
+        "zone": "Tigre",
+        "city": "Tigre",
+        "address": "Río Luján 1648, Tigre",
+        "location_precision": "approximate",
+        "description": "Paseo comercial-gastronómico-cultural del Puerto de Frutos.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "vizora.com.ar",
+            "url": "https://vizora.com.ar"
+          },
+          {
+            "label": "criba.com.ar",
+            "url": "https://criba.com.ar"
+          }
+        ],
+        "tags": [
+          "vizora",
+          "tigre",
+          "comercial",
+          "gastronomia",
+          "cultural"
+        ],
+        "color": "#e31a1c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-the-link-towers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.360824,
+          -34.610244
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-the-link-towers",
+        "name": "The Link Towers",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "comercializacion_vigente_estado_final_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Juana Manso 1801, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto conjunto con Vizora.",
+        "metrics": {
+          "towers": 2,
+          "floors_per_tower": 33
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "fernandezprieto.com.ar",
+            "url": "https://fernandezprieto.com.ar"
+          },
+          {
+            "label": "thelinktowers.com",
+            "url": "https://thelinktowers.com"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-zencity",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.367347,
+          -34.612341
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-zencity",
+        "name": "Zéncity",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "mixto_por_etapas",
+        "original_status": "mixto_por_etapas",
+        "types": [
+          "mixto"
+        ],
+        "original_types": [
+          "mixto"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 1, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto conjunto con Vizora.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "fernandezprieto.com.ar",
+            "url": "https://fernandezprieto.com.ar"
+          },
+          {
+            "label": "bmaestudio.com.ar",
+            "url": "https://bmaestudio.com.ar"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-madero",
+          "caba",
+          "mixto"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-terrazas-del-dique",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.360523,
+          -34.615463
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-terrazas-del-dique",
+        "name": "Terrazas del Dique",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 3, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Residencial histórico en Puerto Madero.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "fernandezprieto.com.ar",
+            "url": "https://fernandezprieto.com.ar"
+          },
+          {
+            "label": "cronista.com",
+            "url": "https://cronista.com"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-terrazas-de-puerto-madero",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.36371,
+          -34.607955
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-terrazas-de-puerto-madero",
+        "name": "Terrazas de Puerto Madero",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 2, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Conjunto residencial histórico de 377 departamentos.",
+        "metrics": {
+          "units": 377
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "cronista.com",
+            "url": "https://cronista.com"
+          },
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-ba-houses",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.366639,
+          -34.616262
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-ba-houses",
+        "name": "BA Houses",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto histórico dentro de la huella de Fernández Prieto en Puerto Madero.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "fernandezprieto.com.ar",
+            "url": "https://fernandezprieto.com.ar"
+          },
+          {
+            "label": "cronista.com",
+            "url": "https://cronista.com"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-terrazas-del-yacht",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.360725,
+          -34.612127
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-terrazas-del-yacht",
+        "name": "Terrazas del Yacht",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial",
+          "mixto"
+        ],
+        "original_types": [
+          "residencial",
+          "locales"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio multifamiliar con locales y amenities.",
+        "metrics": {
+          "total_area_sqm": 10500
+        },
+        "total_area_sqm": 10500,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "fernandezprieto.com.ar",
+            "url": "https://fernandezprieto.com.ar"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-madero",
+          "caba",
+          "residencial",
+          "mixto"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-torres-del-yacht",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.366086,
+          -34.610701
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-torres-del-yacht",
+        "name": "Torres del Yacht",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 4, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Desarrollo conjunto con Creaurban y Emepa.",
+        "metrics": {
+          "towers": 2,
+          "height_m": 140
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "cronista.com",
+            "url": "https://cronista.com"
+          },
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fernandez-prieto-y-asociados-puerto-nuevo-sector-areneras",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3649,
+          -34.5847
+        ]
+      },
+      "properties": {
+        "id": "fernandez-prieto-y-asociados-puerto-nuevo-sector-areneras",
+        "name": "Puerto Nuevo - Sector Areneras",
+        "developer_id": "fernandez-prieto-y-asociados",
+        "developer_name": "Fernández Prieto y Asociados",
+        "principals": [
+          "Alberto Fernández Prieto"
+        ],
+        "status": "pipeline",
+        "original_status": "pipeline",
+        "types": [
+          "mixto"
+        ],
+        "original_types": [
+          "plan_urbano",
+          "mixto"
+        ],
+        "zone": "Puerto Nuevo",
+        "city": "CABA",
+        "address": "Puerto Nuevo, CABA",
+        "location_precision": "approximate",
+        "description": "Plan integral para refuncionalización y desarrollo urbanístico.",
+        "metrics": {
+          "surface_sqm": 452093
+        },
+        "total_area_sqm": 452093,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "fernandezprieto.com.ar",
+            "url": "https://fernandezprieto.com.ar"
+          }
+        ],
+        "tags": [
+          "fernandez-prieto-y-asociados",
+          "puerto-nuevo",
+          "caba",
+          "mixto"
+        ],
+        "color": "#ff7f00"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creaurbana-historica-creaurban-dealcorta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.436794,
+          -34.611087
+        ]
+      },
+      "properties": {
+        "id": "creaurbana-historica-creaurban-dealcorta",
+        "name": "Dealcorta",
+        "developer_id": "creaurbana-historica-creaurban",
+        "developer_name": "Creaurbana / histórica Creaurban",
+        "principals": [
+          "Franco Macri y familia",
+          "Ángelo Calcaterra",
+          "Marcelo Mindlin"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial_premium"
+        ],
+        "zone": "CABA no especificado",
+        "city": "CABA",
+        "address": "corredor Alcorta / CABA",
+        "location_precision": "unknown",
+        "description": "Desarrollo actual de alto estándar con terrazas privadas y vistas abiertas.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "creaurbana.com.ar",
+            "url": "https://creaurbana.com.ar"
+          }
+        ],
+        "tags": [
+          "creaurbana-historica-creaurban",
+          "caba-no-especificado",
+          "caba",
+          "residencial"
+        ],
+        "color": "#386cb0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creaurbana-historica-creaurban-depampa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.450523,
+          -34.556772
+        ]
+      },
+      "properties": {
+        "id": "creaurbana-historica-creaurban-depampa",
+        "name": "DePampa",
+        "developer_id": "creaurbana-historica-creaurban",
+        "developer_name": "Creaurbana / histórica Creaurban",
+        "principals": [
+          "Franco Macri y familia",
+          "Ángelo Calcaterra",
+          "Marcelo Mindlin"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Bajo Belgrano",
+        "city": "CABA",
+        "address": "Bajo Belgrano/CABA",
+        "location_precision": "neighborhood",
+        "description": "Residencias exclusivas de 2 a 4 ambientes.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "creaurbana.com.ar",
+            "url": "https://creaurbana.com.ar"
+          }
+        ],
+        "tags": [
+          "creaurbana-historica-creaurban",
+          "bajo-belgrano",
+          "caba",
+          "residencial"
+        ],
+        "color": "#386cb0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creaurbana-historica-creaurban-coronado",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.415558,
+          -34.573345
+        ]
+      },
+      "properties": {
+        "id": "creaurbana-historica-creaurban-coronado",
+        "name": "Coronado",
+        "developer_id": "creaurbana-historica-creaurban",
+        "developer_name": "Creaurbana / histórica Creaurban",
+        "principals": [
+          "Franco Macri y familia",
+          "Ángelo Calcaterra",
+          "Marcelo Mindlin"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial_premium"
+        ],
+        "zone": "Palermo Chico",
+        "city": "CABA",
+        "address": "Barrio Parque/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio escalonado de lujo en Barrio Parque.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "creaurbana.com.ar",
+            "url": "https://creaurbana.com.ar"
+          }
+        ],
+        "tags": [
+          "creaurbana-historica-creaurban",
+          "palermo-chico",
+          "caba",
+          "residencial"
+        ],
+        "color": "#386cb0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creaurbana-historica-creaurban-mulieris-towers",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.362732,
+          -34.615915
+        ]
+      },
+      "properties": {
+        "id": "creaurbana-historica-creaurban-mulieris-towers",
+        "name": "Mulieris Towers",
+        "developer_id": "creaurbana-historica-creaurban",
+        "developer_name": "Creaurbana / histórica Creaurban",
+        "principals": [
+          "Franco Macri y familia",
+          "Ángelo Calcaterra",
+          "Marcelo Mindlin"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 2, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Dos torres de 161 metros en Puerto Madero.",
+        "metrics": {
+          "towers": 2,
+          "height_m": 161,
+          "floors": 45,
+          "total_area_sqm": 64800
+        },
+        "total_area_sqm": 64800,
+        "estimated_value_usd": 397872000,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          },
+          {
+            "label": "wikipedia.org",
+            "url": "https://wikipedia.org"
+          },
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          }
+        ],
+        "tags": [
+          "creaurbana-historica-creaurban",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#386cb0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creaurbana-historica-creaurban-art-maria",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.361586,
+          -34.60916
+        ]
+      },
+      "properties": {
+        "id": "creaurbana-historica-creaurban-art-maria",
+        "name": "Art María",
+        "developer_id": "creaurbana-historica-creaurban",
+        "developer_name": "Creaurbana / histórica Creaurban",
+        "principals": [
+          "Franco Macri y familia",
+          "Ángelo Calcaterra",
+          "Marcelo Mindlin"
+        ],
+        "status": "finalizado",
+        "original_status": "finalizado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Dique 1, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Dos torres de 22 pisos y 190 departamentos conectadas por puente superior.",
+        "metrics": {
+          "towers": 2,
+          "floors": 22,
+          "units": 190
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": 45000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "inversión reportada para área residencial",
+        "sources": [
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          },
+          {
+            "label": "soldati.com",
+            "url": "https://soldati.com"
+          }
+        ],
+        "tags": [
+          "creaurbana-historica-creaurban",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#386cb0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "creaurbana-historica-creaurban-lote-ex-itba-nuevo-proyecto",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.367501,
+          -34.613777
+        ]
+      },
+      "properties": {
+        "id": "creaurbana-historica-creaurban-lote-ex-itba-nuevo-proyecto",
+        "name": "Lote ex ITBA / nuevo proyecto",
+        "developer_id": "creaurbana-historica-creaurban",
+        "developer_name": "Creaurbana / histórica Creaurban",
+        "principals": [
+          "Franco Macri y familia",
+          "Ángelo Calcaterra",
+          "Marcelo Mindlin"
+        ],
+        "status": "pipeline",
+        "original_status": "pipeline",
+        "types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "hotel"
+        ],
+        "original_types": [
+          "mixto",
+          "residencial",
+          "oficinas",
+          "eventual_hotel"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "a pasos de Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Compra del ex ITBA en 2025 para eventual desarrollo de 50.000 m².",
+        "metrics": {
+          "potential_project_sqm": 50000
+        },
+        "total_area_sqm": 50000,
+        "estimated_value_usd": 30000000,
+        "usd_m2_proxy": null,
+        "valuation_method": "announced_investment_or_reference",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": "precio de compra del activo/lote",
+        "sources": [
+          {
+            "label": "lanacion.com.ar",
+            "url": "https://lanacion.com.ar"
+          }
+        ],
+        "tags": [
+          "creaurbana-historica-creaurban",
+          "puerto-madero",
+          "caba",
+          "mixto",
+          "residencial",
+          "oficinas",
+          "hotel"
+        ],
+        "color": "#386cb0"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-alvear-alvear-palace-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.399723,
+          -34.588572
+        ]
+      },
+      "properties": {
+        "id": "grupo-alvear-alvear-palace-hotel",
+        "name": "Alvear Palace Hotel",
+        "developer_id": "grupo-alvear",
+        "developer_name": "Grupo Alvear",
+        "principals": [
+          "David Sutton"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "hotel"
+        ],
+        "original_types": [
+          "hotel"
+        ],
+        "zone": "Recoleta",
+        "city": "CABA",
+        "address": "Recoleta/CABA",
+        "location_precision": "neighborhood",
+        "description": "Hotel insignia del grupo en Recoleta.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "alvearpalace.com",
+            "url": "https://alvearpalace.com"
+          }
+        ],
+        "tags": [
+          "grupo-alvear",
+          "recoleta",
+          "caba",
+          "hotel"
+        ],
+        "color": "#bf5b17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-alvear-alvear-art-hotel",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.372972,
+          -34.588668
+        ]
+      },
+      "properties": {
+        "id": "grupo-alvear-alvear-art-hotel",
+        "name": "Alvear Art Hotel",
+        "developer_id": "grupo-alvear",
+        "developer_name": "Grupo Alvear",
+        "principals": [
+          "David Sutton"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "hotel"
+        ],
+        "original_types": [
+          "hotel"
+        ],
+        "zone": "Retiro / Catalinas",
+        "city": "CABA",
+        "address": "Suipacha 1036, Retiro/CABA",
+        "location_precision": "neighborhood",
+        "description": "Hotel moderno de 17 plantas y 139 habitaciones.",
+        "metrics": {
+          "floors": 17,
+          "rooms": 139
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "alvearart.com",
+            "url": "https://alvearart.com"
+          },
+          {
+            "label": "booking.com",
+            "url": "https://booking.com"
+          }
+        ],
+        "tags": [
+          "grupo-alvear",
+          "retiro-catalinas",
+          "caba",
+          "hotel"
+        ],
+        "color": "#bf5b17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-alvear-alvear-icon-hotel-residences",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.35937,
+          -34.614408
+        ]
+      },
+      "properties": {
+        "id": "grupo-alvear-alvear-icon-hotel-residences",
+        "name": "Alvear Icon Hotel & Residences",
+        "developer_id": "grupo-alvear",
+        "developer_name": "Grupo Alvear",
+        "principals": [
+          "David Sutton"
+        ],
+        "status": "operando",
+        "original_status": "operando",
+        "types": [
+          "mixto",
+          "hotel",
+          "residencial"
+        ],
+        "original_types": [
+          "mixto",
+          "hotel",
+          "residencial"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Aimé Paine, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio mixto del grupo en Puerto Madero.",
+        "metrics": {
+          "floors": 32,
+          "hotel_rooms": 159
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": "proxy útil sólo para la parte residencial",
+        "sources": [
+          {
+            "label": "alvearicon.com",
+            "url": "https://alvearicon.com"
+          },
+          {
+            "label": "alvearhotels.com",
+            "url": "https://alvearhotels.com"
+          }
+        ],
+        "tags": [
+          "grupo-alvear",
+          "puerto-madero",
+          "caba",
+          "mixto",
+          "hotel",
+          "residencial"
+        ],
+        "color": "#bf5b17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-alvear-alvear-tower",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.365392,
+          -34.60798
+        ]
+      },
+      "properties": {
+        "id": "grupo-alvear-alvear-tower",
+        "name": "Alvear Tower",
+        "developer_id": "grupo-alvear",
+        "developer_name": "Grupo Alvear",
+        "principals": [
+          "David Sutton"
+        ],
+        "status": "operando",
+        "original_status": "finalizado_operando",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial_premium"
+        ],
+        "zone": "Puerto Madero",
+        "city": "CABA",
+        "address": "Azucena Villaflor 559/500, Puerto Madero/CABA",
+        "location_precision": "neighborhood",
+        "description": "Torre residencial más alta de la Argentina.",
+        "metrics": {
+          "height_m": 235,
+          "floors": 54,
+          "residential_condo_area_sqm": 34000,
+          "budget_usd": 130000000
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": 208760000,
+        "usd_m2_proxy": 6140,
+        "valuation_method": "project_whole_estimate",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "alveartower.com",
+            "url": "https://alveartower.com"
+          },
+          {
+            "label": "soldati.com",
+            "url": "https://soldati.com"
+          },
+          {
+            "label": "wikipedia.org",
+            "url": "https://wikipedia.org"
+          },
+          {
+            "label": "criba.com.ar",
+            "url": "https://criba.com.ar"
+          }
+        ],
+        "tags": [
+          "grupo-alvear",
+          "puerto-madero",
+          "caba",
+          "residencial"
+        ],
+        "color": "#bf5b17"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-briones-brigos-recoleta",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.397094,
+          -34.594187
+        ]
+      },
+      "properties": {
+        "id": "grupo-briones-brigos-recoleta",
+        "name": "Brigos Recoleta",
+        "developer_id": "grupo-briones",
+        "developer_name": "Grupo Briones",
+        "principals": [
+          "Beltrán Briones",
+          "Iván Briones"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial",
+          "mixto"
+        ],
+        "original_types": [
+          "residencial",
+          "apto_profesional"
+        ],
+        "zone": "Recoleta",
+        "city": "CABA",
+        "address": "Larrea 838, Recoleta/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio de 13 pisos con unidades de 1 a 3 ambientes.",
+        "metrics": {
+          "floors": 13
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "grupobriones.com.ar",
+            "url": "https://grupobriones.com.ar"
+          }
+        ],
+        "tags": [
+          "grupo-briones",
+          "recoleta",
+          "caba",
+          "residencial",
+          "mixto"
+        ],
+        "color": "#4d4d4d"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-briones-brigos-nunez",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.463858,
+          -34.545445
+        ]
+      },
+      "properties": {
+        "id": "grupo-briones-brigos-nunez",
+        "name": "Brigos Núñez",
+        "developer_id": "grupo-briones",
+        "developer_name": "Grupo Briones",
+        "principals": [
+          "Beltrán Briones",
+          "Iván Briones"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Nunez",
+        "city": "CABA",
+        "address": "Núñez/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto de 14 pisos con unidades de 1 y 2 ambientes.",
+        "metrics": {
+          "floors": 14
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3310,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "grupobriones.com.ar",
+            "url": "https://grupobriones.com.ar"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "grupo-briones",
+          "nunez",
+          "caba",
+          "residencial"
+        ],
+        "color": "#4d4d4d"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-briones-brigos-palermo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.417641,
+          -34.586419
+        ]
+      },
+      "properties": {
+        "id": "grupo-briones-brigos-palermo",
+        "name": "Brigos Palermo",
+        "developer_id": "grupo-briones",
+        "developer_name": "Grupo Briones",
+        "principals": [
+          "Beltrán Briones",
+          "Iván Briones"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial",
+          "mixto"
+        ],
+        "original_types": [
+          "residencial",
+          "apto_profesional"
+        ],
+        "zone": "Palermo",
+        "city": "CABA",
+        "address": "Av. Córdoba 4309, Palermo/CABA",
+        "location_precision": "neighborhood",
+        "description": "El extracto indexado tiene inconsistencia entre 13 pisos y 7 niveles; conviene validar brochure comercial.",
+        "metrics": {
+          "floors_public_range": "7-13"
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3430,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "media_baja",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "grupobriones.com.ar",
+            "url": "https://grupobriones.com.ar"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "grupo-briones",
+          "palermo",
+          "caba",
+          "residencial",
+          "mixto"
+        ],
+        "color": "#4d4d4d"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "grupo-briones-casa-huidobro",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.490472,
+          -34.540468
+        ]
+      },
+      "properties": {
+        "id": "grupo-briones-casa-huidobro",
+        "name": "Casa Huidobro",
+        "developer_id": "grupo-briones",
+        "developer_name": "Grupo Briones",
+        "principals": [
+          "Beltrán Briones",
+          "Iván Briones"
+        ],
+        "status": "en_construccion",
+        "original_status": "en_construccion",
+        "types": [
+          "residencial",
+          "mixto"
+        ],
+        "original_types": [
+          "residencial",
+          "apto_profesional"
+        ],
+        "zone": "Saavedra",
+        "city": "CABA",
+        "address": "Saavedra/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio de 7 pisos con terrazas, jardín, parrilla y pileta.",
+        "metrics": {
+          "floors": 7
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "grupobriones.com.ar",
+            "url": "https://grupobriones.com.ar"
+          }
+        ],
+        "tags": [
+          "grupo-briones",
+          "saavedra",
+          "caba",
+          "residencial",
+          "mixto"
+        ],
+        "color": "#4d4d4d"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-casa-besares",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.434758,
+          -34.604545
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-casa-besares",
+        "name": "Casa Besares",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_estado_final_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "CABA no especificado",
+        "city": "CABA",
+        "address": "CABA, corredor norte probable",
+        "location_precision": "unknown",
+        "description": "Proyecto residencial con hormigón visto y barandas de vidrio.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "caba-no-especificado",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-terrazas-de-nunez",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.470336,
+          -34.549232
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-terrazas-de-nunez",
+        "name": "Terrazas de Núñez",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_estado_final_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Nunez",
+        "city": "CABA",
+        "address": "Núñez/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto residencial cerca de accesos a General Paz/Panamericana.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3310,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "nunez",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-edificio-de-la-flor-ii",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.446123,
+          -34.614072
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-edificio-de-la-flor-ii",
+        "name": "Edificio de la Flor II",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_obra_avanzada",
+        "types": [
+          "residencial",
+          "mixto"
+        ],
+        "original_types": [
+          "residencial",
+          "local",
+          "apto_profesional"
+        ],
+        "zone": "Caballito",
+        "city": "CABA",
+        "address": "Río de Janeiro 866, Caballito/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio con cocheras y local comercial; 90% vendido según la ficha indexada.",
+        "metrics": {
+          "sold_pct_reported": 90
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "caballito",
+          "caba",
+          "residencial",
+          "mixto"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-altos-de-nunez",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.462361,
+          -34.550942
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-altos-de-nunez",
+        "name": "Altos de Núñez",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_obra_avanzada",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Nunez",
+        "city": "CABA",
+        "address": "Av. Cabildo al 4600, Núñez/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio de doble frente con 70% vendido según la ficha indexada.",
+        "metrics": {
+          "sold_pct_reported": 70
+        },
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3310,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "nunez",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-casa-moldes",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.441236,
+          -34.608332
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-casa-moldes",
+        "name": "Casa Moldes",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_estado_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "CABA no especificado",
+        "city": "CABA",
+        "address": "CABA",
+        "location_precision": "unknown",
+        "description": "Proyecto de estudios a 4 ambientes.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "caba-no-especificado",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-casa-correa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.467472,
+          -34.543768
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-casa-correa",
+        "name": "Casa Correa",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_estado_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Nunez",
+        "city": "CABA",
+        "address": "Núñez/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto con unidades de 1, 2 y 3 ambientes.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": 3310,
+        "valuation_method": "price_proxy_only",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          },
+          {
+            "label": "iprofesional.com",
+            "url": "https://iprofesional.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "nunez",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-rio4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.443494,
+          -34.619687
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-rio4",
+        "name": "Río4",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion",
+        "types": [
+          "residencial",
+          "mixto"
+        ],
+        "original_types": [
+          "residencial",
+          "apto_profesional"
+        ],
+        "zone": "Caballito",
+        "city": "CABA",
+        "address": "Caballito/CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto de 1 a 4 ambientes en el centro geográfico de la ciudad.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "caballito",
+          "caba",
+          "residencial",
+          "mixto"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-congreso-2714",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.433261,
+          -34.610042
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-congreso-2714",
+        "name": "Congreso 2714",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_estado_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "CABA no especificado",
+        "city": "CABA",
+        "address": "CABA",
+        "location_precision": "unknown",
+        "description": "Proyecto residencial con terminaciones premium según ficha indexada.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "caba-no-especificado",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-paseo-de-la-cisterna",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.372558,
+          -34.603445
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-paseo-de-la-cisterna",
+        "name": "Paseo de la Cisterna",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "operando_o_comercializacion",
+        "types": [
+          "mixto",
+          "residencial",
+          "cultural"
+        ],
+        "original_types": [
+          "mixto",
+          "residencial_o_turistico",
+          "cultural"
+        ],
+        "zone": "Microcentro / San Nicolas",
+        "city": "CABA",
+        "address": "Moreno 550, San Nicolás/CABA",
+        "location_precision": "neighborhood",
+        "description": "Activo en el centro histórico con museo de sitio y cisterna arqueológica integrada.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "microcentro-san-nicolas",
+          "caba",
+          "mixto",
+          "residencial",
+          "cultural"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-paseo-chacabuco",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.373523,
+          -34.619572
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-paseo-chacabuco",
+        "name": "Paseo Chacabuco",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion",
+        "types": [
+          "mixto",
+          "residencial"
+        ],
+        "original_types": [
+          "mixto",
+          "residencial_o_turistico"
+        ],
+        "zone": "San Telmo / Casco Historico",
+        "city": "CABA",
+        "address": "casco histórico, CABA",
+        "location_precision": "neighborhood",
+        "description": "Proyecto en el corazón histórico de la ciudad.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "san-telmo-casco-historico",
+          "caba",
+          "mixto",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-rivera-mystic",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4846,
+          -34.5703
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-rivera-mystic",
+        "name": "Rivera Mystic",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "residencial"
+        ],
+        "zone": "Villa Urquiza",
+        "city": "CABA",
+        "address": "Villa Urquiza/CABA",
+        "location_precision": "neighborhood",
+        "description": "Edificio de doble frente con terminaciones y servicios de categoría.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "villa-urquiza",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "estudio-kohon-paseo-bolivar",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.438372,
+          -34.602868
+        ]
+      },
+      "properties": {
+        "id": "estudio-kohon-paseo-bolivar",
+        "name": "Paseo Bolívar",
+        "developer_id": "estudio-kohon",
+        "developer_name": "Estudio Kohon",
+        "principals": [
+          "José Kohon"
+        ],
+        "status": "en_comercializacion",
+        "original_status": "en_comercializacion_estado_no_confirmado",
+        "types": [
+          "residencial"
+        ],
+        "original_types": [
+          "mixto_o_residencial"
+        ],
+        "zone": "CABA no especificado",
+        "city": "CABA",
+        "address": "CABA",
+        "location_precision": "unknown",
+        "description": "Proyecto listado en el archivo público del estudio, con indexación incompleta.",
+        "metrics": {},
+        "total_area_sqm": null,
+        "estimated_value_usd": null,
+        "usd_m2_proxy": null,
+        "valuation_method": "none",
+        "valuation_confidence": "no_aplica",
+        "valuation_basis": null,
+        "sources": [
+          {
+            "label": "estudiokohon.com",
+            "url": "https://estudiokohon.com"
+          }
+        ],
+        "tags": [
+          "estudio-kohon",
+          "caba-no-especificado",
+          "caba",
+          "residencial"
+        ],
+        "color": "#d7191c"
+      }
+    }
+  ]
+}

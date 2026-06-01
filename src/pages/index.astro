@@ -1,0 +1,8 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AtlasApp from '@/components/AtlasApp';
+---
+
+<BaseLayout>
+  <AtlasApp client:load basePath={import.meta.env.BASE_URL} />
+</BaseLayout>

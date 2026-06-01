@@ -1,0 +1,347 @@
+{
+  "generated_at": "2026-06-01T00:01:25.407Z",
+  "totals": {
+    "developers": 12,
+    "projects": 99,
+    "projects_with_value": 19,
+    "estimated_value_usd": 4180586095
+  },
+  "developers": [
+    {
+      "id": "consultatio",
+      "name": "Consultatio",
+      "principals": [
+        "Eduardo Costantini"
+      ],
+      "coverage": "media_alta",
+      "color": "#d7191c",
+      "project_count": 12,
+      "estimated_value_usd": 118919000
+    },
+    {
+      "id": "ribera-desarrollos-grupo-de-narvaez",
+      "name": "Ribera Desarrollos / Grupo De Narváez",
+      "principals": [
+        "Francisco de Narváez",
+        "Carlos de Narváez"
+      ],
+      "coverage": "alta",
+      "color": "#2c7bb6",
+      "project_count": 1,
+      "estimated_value_usd": 800000000
+    },
+    {
+      "id": "tglt-gcdi",
+      "name": "TGLT-GCDI",
+      "principals": [
+        "Nicolás Caputo",
+        "Eduardo Elsztain"
+      ],
+      "coverage": "alta",
+      "color": "#fdae61",
+      "project_count": 6,
+      "estimated_value_usd": 0
+    },
+    {
+      "id": "raghsa",
+      "name": "RAGHSA",
+      "principals": [
+        "Moisés Khafif"
+      ],
+      "coverage": "alta",
+      "color": "#1a9641",
+      "project_count": 10,
+      "estimated_value_usd": 1123809000
+    },
+    {
+      "id": "irsa",
+      "name": "IRSA",
+      "principals": [
+        "Eduardo Elsztain"
+      ],
+      "coverage": "alta",
+      "color": "#7b3294",
+      "project_count": 20,
+      "estimated_value_usd": 0
+    },
+    {
+      "id": "newside-gnv-group",
+      "name": "Newside / GNV Group",
+      "principals": [
+        "Jorge Ginevra",
+        "Alejandro Ginevra"
+      ],
+      "coverage": "alta",
+      "color": "#008080",
+      "project_count": 7,
+      "estimated_value_usd": 1200594040
+    },
+    {
+      "id": "vizora",
+      "name": "Vizora",
+      "principals": [
+        "Jorge Brito",
+        "Milagros Brito"
+      ],
+      "coverage": "alta",
+      "color": "#e31a1c",
+      "project_count": 9,
+      "estimated_value_usd": 255632055
+    },
+    {
+      "id": "fernandez-prieto-y-asociados",
+      "name": "Fernández Prieto y Asociados",
+      "principals": [
+        "Alberto Fernández Prieto"
+      ],
+      "coverage": "media",
+      "color": "#ff7f00",
+      "project_count": 8,
+      "estimated_value_usd": 0
+    },
+    {
+      "id": "creaurbana-historica-creaurban",
+      "name": "Creaurbana / histórica Creaurban",
+      "principals": [
+        "Franco Macri y familia",
+        "Ángelo Calcaterra",
+        "Marcelo Mindlin"
+      ],
+      "coverage": "media_alta",
+      "color": "#386cb0",
+      "project_count": 6,
+      "estimated_value_usd": 472872000
+    },
+    {
+      "id": "grupo-alvear",
+      "name": "Grupo Alvear",
+      "principals": [
+        "David Sutton"
+      ],
+      "coverage": "alta",
+      "color": "#bf5b17",
+      "project_count": 4,
+      "estimated_value_usd": 208760000
+    },
+    {
+      "id": "grupo-briones",
+      "name": "Grupo Briones",
+      "principals": [
+        "Beltrán Briones",
+        "Iván Briones"
+      ],
+      "coverage": "alta_para_portfolio_publico_actual",
+      "color": "#4d4d4d",
+      "project_count": 4,
+      "estimated_value_usd": 0
+    },
+    {
+      "id": "estudio-kohon",
+      "name": "Estudio Kohon",
+      "principals": [
+        "José Kohon"
+      ],
+      "coverage": "media",
+      "color": "#d7191c",
+      "project_count": 12,
+      "estimated_value_usd": 0
+    }
+  ],
+  "zones": [
+    {
+      "zone": "Retiro / Catalinas",
+      "project_count": 7,
+      "estimated_value_usd": 8000000
+    },
+    {
+      "zone": "Microcentro / San Nicolas",
+      "project_count": 4,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Tigre",
+      "project_count": 4,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Escobar",
+      "project_count": 1,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Puerto Madero",
+      "project_count": 28,
+      "estimated_value_usd": 2496226040
+    },
+    {
+      "zone": "CABA no especificado",
+      "project_count": 7,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Nordelta",
+      "project_count": 1,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Palermo",
+      "project_count": 9,
+      "estimated_value_usd": 347700000
+    },
+    {
+      "zone": "Palermo Chico",
+      "project_count": 4,
+      "estimated_value_usd": 273028000
+    },
+    {
+      "zone": "Vicente Lopez",
+      "project_count": 1,
+      "estimated_value_usd": 800000000
+    },
+    {
+      "zone": "Nunez",
+      "project_count": 7,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "San Telmo / Casco Historico",
+      "project_count": 2,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Bajo Belgrano",
+      "project_count": 2,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Montserrat",
+      "project_count": 3,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Saavedra",
+      "project_count": 7,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Recoleta",
+      "project_count": 3,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Avellaneda",
+      "project_count": 1,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Caballito",
+      "project_count": 3,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Costanera Sur",
+      "project_count": 1,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "San Isidro",
+      "project_count": 1,
+      "estimated_value_usd": 255632055
+    },
+    {
+      "zone": "San Fernando",
+      "project_count": 1,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Puerto Nuevo",
+      "project_count": 1,
+      "estimated_value_usd": 0
+    },
+    {
+      "zone": "Villa Urquiza",
+      "project_count": 1,
+      "estimated_value_usd": 0
+    }
+  ],
+  "statuses": [
+    {
+      "status": "operando",
+      "project_count": 31
+    },
+    {
+      "status": "mixto_por_etapas",
+      "project_count": 9
+    },
+    {
+      "status": "en_comercializacion",
+      "project_count": 15
+    },
+    {
+      "status": "en_construccion",
+      "project_count": 11
+    },
+    {
+      "status": "pipeline",
+      "project_count": 6
+    },
+    {
+      "status": "finalizado",
+      "project_count": 24
+    },
+    {
+      "status": "estado_no_confirmado",
+      "project_count": 3
+    }
+  ],
+  "types": [
+    {
+      "type": "oficinas",
+      "project_count": 23
+    },
+    {
+      "type": "urbanizacion",
+      "project_count": 4
+    },
+    {
+      "type": "residencial",
+      "project_count": 61
+    },
+    {
+      "type": "comercial",
+      "project_count": 12
+    },
+    {
+      "type": "servicios",
+      "project_count": 3
+    },
+    {
+      "type": "mixto",
+      "project_count": 21
+    },
+    {
+      "type": "terreno_desarrollo",
+      "project_count": 1
+    },
+    {
+      "type": "hotel",
+      "project_count": 7
+    },
+    {
+      "type": "coworking",
+      "project_count": 1
+    },
+    {
+      "type": "shopping_center",
+      "project_count": 6
+    },
+    {
+      "type": "gastronomia",
+      "project_count": 2
+    },
+    {
+      "type": "cultural",
+      "project_count": 2
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout title="Metodología | Atlas de poder inmobiliario urbano">
+  <main class="method-page">
+    <a class="back-link" href={base}>Volver al atlas</a>
+    <section class="method-hero">
+      <p class="kicker">Metodología</p>
+      <h1>Un dataset auditable para mirar poder urbano.</h1>
+      <p>
+        La fuente primaria es el informe de investigación incluido en el repositorio. El pipeline extrae el JSON,
+        normaliza estados, tipos, valuaciones y ubicaciones, y publica archivos reutilizables para análisis.
+      </p>
+    </section>
+
+    <section class="method-grid">
+      <article>
+        <h2>Fuente</h2>
+        <p>
+          El archivo <code>deep-research-report.md</code> contiene el dataset prototipo con desarrollistas,
+          proyectos, métricas, valuaciones y fuentes. El script <code>scripts/build-data.ts</code> lo convierte en datos
+          web.
+        </p>
+      </article>
+      <article>
+        <h2>Geocodificación</h2>
+        <p>
+          Esta v0.1 usa coordenadas aproximadas por dirección, barrio o macrozona. Cada ficha conserva
+          <code>location_precision</code> para separar puntos exactos, barriales y aproximados.
+        </p>
+      </article>
+      <article>
+        <h2>Valuación</h2>
+        <p>
+          Las valuaciones mezclan referencias anunciadas, valores estimados por proxy y casos sin soporte suficiente.
+          El campo de confianza debe leerse como advertencia metodológica, no como tasación financiera.
+        </p>
+      </article>
+      <article>
+        <h2>Descargas</h2>
+        <p>
+          <a href={`${base}data/projects.geojson`}>GeoJSON principal</a>,
+          <a href={`${base}data/summary.json`}>resumen agregado</a> y
+          <a href={`${base}data/source.json`}>JSON fuente extraído</a>.
+        </p>
+      </article>
+    </section>
+  </main>
+</BaseLayout>
