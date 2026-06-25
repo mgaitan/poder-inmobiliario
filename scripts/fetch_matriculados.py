@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run
 # /// script
 # requires-python = ">=3.11"
 # dependencies = [
@@ -10,6 +10,18 @@
 Descarga todos los matriculados del Colegio Inmobiliario Argentina.
 Itera sobre combinaciones de 2 caracteres como query y pagina con offset.
 Deduplica por número de matrícula y guarda en JSON.
+
+Fuente: https://www.colegioinmobiliario.org.ar/servicios/guia-de-matriculados/buscar
+
+Instalación de uv (gestor de paquetes/entornos Python):
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+    # o: pip install uv
+
+Ejecución:
+    uv run scripts/fetch_matriculados.py
+    # o directamente si tiene permisos de ejecución:
+    chmod +x scripts/fetch_matriculados.py
+    ./scripts/fetch_matriculados.py
 """
 
 import asyncio
